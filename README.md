@@ -108,7 +108,7 @@ story_app/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/AbdallaEid/Story_App.git
+   git clone https://github.com/abdallah01003228548/Story_App-master.git
    cd Story_App
    ```
 
